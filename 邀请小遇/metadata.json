@@ -1,0 +1,6 @@
+{
+  "name": "邀请小遇",
+  "description": "不知邀请小遇出来玩的超级简洁网页",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
